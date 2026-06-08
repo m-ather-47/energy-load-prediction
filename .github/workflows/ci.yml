@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  python-smoke-checks:
+    name: Python smoke checks
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install core dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "pandas>=2.2" "numpy>=1.26" "scikit-learn>=1.4" "streamlit>=1.35" "plotly>=5.22"
+
+      - name: Compile Python modules
+        run: python -m py_compile app.py forecast_core.py train.py train_pjmw.py
+
+      - name: Check CLI entry point
+        run: python train.py --help
