@@ -1,0 +1,271 @@
+{
+  "Gradient Boosting": {
+    "Gradient Boosting_hour": {
+      "MAE": 49.60484124188392,
+      "RMSE": 64.16383694892073,
+      "MAPE": 0.9020086717087129,
+      "sMAPE": 0.9014657330760633
+    },
+    "Gradient Boosting_hour_wf": {
+      "MAE": 49.8527966362775,
+      "RMSE": 66.12123659168854,
+      "MAPE": 0.9023666260392816,
+      "sMAPE": 0.9018504329757485
+    },
+    "Gradient Boosting_hour_rows": 143232,
+    "Gradient Boosting_hour_peak": 7330.0,
+    "Gradient Boosting_hour_alerts": 0,
+    "Gradient Boosting_day": {
+      "MAE": 226.78831401432367,
+      "RMSE": 304.5543003341057,
+      "MAPE": 4.00860032435057,
+      "sMAPE": 3.984735238923555
+    },
+    "Gradient Boosting_day_wf": {
+      "MAE": 236.24972978021876,
+      "RMSE": 314.84988124424575,
+      "MAPE": 4.110940604822274,
+      "sMAPE": 4.122511308826662
+    },
+    "Gradient Boosting_day_rows": 5969,
+    "Gradient Boosting_day_peak": 6905.249999999999,
+    "Gradient Boosting_day_alerts": 0,
+    "Gradient Boosting_week": {
+      "MAE": 325.01744777612765,
+      "RMSE": 420.06816557701507,
+      "MAPE": 5.7494098948556855,
+      "sMAPE": 5.690680533246624
+    },
+    "Gradient Boosting_week_wf": {
+      "MAE": 331.2702163239035,
+      "RMSE": 418.34370582376187,
+      "MAPE": 5.790430644019293,
+      "sMAPE": 5.815520834374929
+    },
+    "Gradient Boosting_week_rows": 853,
+    "Gradient Boosting_week_peak": 6706.483105218135,
+    "Gradient Boosting_week_alerts": 0
+  },
+  "Random Forest": {
+    "Random Forest_hour": {
+      "MAE": 52.26843987804372,
+      "RMSE": 68.80902982590544,
+      "MAPE": 0.946562555966808,
+      "sMAPE": 0.9459780023660084
+    },
+    "Random Forest_hour_wf": {
+      "MAE": 52.97577665724043,
+      "RMSE": 71.35164325965262,
+      "MAPE": 0.955274936790714,
+      "sMAPE": 0.9547856667490384
+    },
+    "Random Forest_hour_rows": 143232,
+    "Random Forest_hour_peak": 7330.0,
+    "Random Forest_hour_alerts": 0,
+    "Random Forest_day": {
+      "MAE": 227.46588809438066,
+      "RMSE": 304.1638626194637,
+      "MAPE": 4.017359840181386,
+      "sMAPE": 4.008325670020117
+    },
+    "Random Forest_day_wf": {
+      "MAE": 232.6789717101282,
+      "RMSE": 312.26993245543287,
+      "MAPE": 4.065318126680511,
+      "sMAPE": 4.066993479595168
+    },
+    "Random Forest_day_rows": 5969,
+    "Random Forest_day_peak": 6905.249999999999,
+    "Random Forest_day_alerts": 0,
+    "Random Forest_week": {
+      "MAE": 306.7405178286508,
+      "RMSE": 393.3566146876756,
+      "MAPE": 5.4211035848533164,
+      "sMAPE": 5.372970036321156
+    },
+    "Random Forest_week_wf": {
+      "MAE": 301.10690923366775,
+      "RMSE": 386.13518865097996,
+      "MAPE": 5.253281488461954,
+      "sMAPE": 5.264190216242411
+    },
+    "Random Forest_week_rows": 853,
+    "Random Forest_week_peak": 6706.483105218135,
+    "Random Forest_week_alerts": 0
+  },
+  "Ridge Regression": {
+    "Ridge Regression_hour": {
+      "MAE": 75.77100149865927,
+      "RMSE": 98.5372519991507,
+      "MAPE": 1.3761405297054454,
+      "sMAPE": 1.3762453548999865
+    },
+    "Ridge Regression_hour_wf": {
+      "MAE": 78.71738740995401,
+      "RMSE": 103.77520736495956,
+      "MAPE": 1.4258819444773916,
+      "sMAPE": 1.4262124389634347
+    },
+    "Ridge Regression_hour_rows": 143232,
+    "Ridge Regression_hour_peak": 7330.0,
+    "Ridge Regression_hour_alerts": 0,
+    "Ridge Regression_day": {
+      "MAE": 232.22190482301022,
+      "RMSE": 307.49429200404114,
+      "MAPE": 4.097648630289426,
+      "sMAPE": 4.099069588150019
+    },
+    "Ridge Regression_day_wf": {
+      "MAE": 235.60561432970243,
+      "RMSE": 312.28193494502875,
+      "MAPE": 4.128662726235067,
+      "sMAPE": 4.143781894799241
+    },
+    "Ridge Regression_day_rows": 5969,
+    "Ridge Regression_day_peak": 6905.249999999999,
+    "Ridge Regression_day_alerts": 0,
+    "Ridge Regression_week": {
+      "MAE": 293.76411358022494,
+      "RMSE": 380.01748133024086,
+      "MAPE": 5.174975327376928,
+      "sMAPE": 5.15232438266774
+    },
+    "Ridge Regression_week_wf": {
+      "MAE": 288.45066814230734,
+      "RMSE": 375.1833121484055,
+      "MAPE": 5.026685809205582,
+      "sMAPE": 5.044576271108677
+    },
+    "Ridge Regression_week_rows": 853,
+    "Ridge Regression_week_peak": 6706.483105218135,
+    "Ridge Regression_week_alerts": 0
+  },
+  "LSTM": {
+    "LSTM_hour": {
+      "MAE": 256.56319602824146,
+      "RMSE": 307.4020036936783,
+      "MAPE": 4.1976554863306506,
+      "sMAPE": 4.302482315938971
+    },
+    "LSTM_hour_wf": {},
+    "LSTM_hour_rows": 5000,
+    "LSTM_hour_peak": 7489.0,
+    "LSTM_hour_alerts": 0,
+    "LSTM_day": {
+      "MAE": 289.12111404096714,
+      "RMSE": 375.4706178339318,
+      "MAPE": 5.176198667167014,
+      "sMAPE": 5.1213798259860255
+    },
+    "LSTM_day_wf": {},
+    "LSTM_day_rows": 5969,
+    "LSTM_day_peak": 6905.249999999999,
+    "LSTM_day_alerts": 0,
+    "LSTM_week": {
+      "MAE": 324.5011307207822,
+      "RMSE": 413.83815754570077,
+      "MAPE": 5.809386762775699,
+      "sMAPE": 5.715852369640708
+    },
+    "LSTM_week_wf": {},
+    "LSTM_week_rows": 853,
+    "LSTM_week_peak": 6706.483105218135,
+    "LSTM_week_alerts": 0
+  },
+  "GRU": {
+    "GRU_hour": {
+      "MAE": 276.2061019486769,
+      "RMSE": 332.45602062819285,
+      "MAPE": 4.615543702244658,
+      "sMAPE": 4.756301439757786
+    },
+    "GRU_hour_wf": {},
+    "GRU_hour_rows": 5000,
+    "GRU_hour_peak": 7489.0,
+    "GRU_hour_alerts": 3,
+    "GRU_day": {
+      "MAE": 299.0431240449199,
+      "RMSE": 388.19283993434345,
+      "MAPE": 5.39595364787246,
+      "sMAPE": 5.2871863465239395
+    },
+    "GRU_day_wf": {},
+    "GRU_day_rows": 5969,
+    "GRU_day_peak": 6905.249999999999,
+    "GRU_day_alerts": 0,
+    "GRU_week": {
+      "MAE": 323.30838751021673,
+      "RMSE": 409.5282555956738,
+      "MAPE": 5.783581920439664,
+      "sMAPE": 5.711222394562525
+    },
+    "GRU_week_wf": {},
+    "GRU_week_rows": 853,
+    "GRU_week_peak": 6706.483105218135,
+    "GRU_week_alerts": 0
+  },
+  "1D CNN": {
+    "1D CNN_hour": {
+      "MAE": 413.23083521367107,
+      "RMSE": 504.78620024205435,
+      "MAPE": 7.013092291335676,
+      "sMAPE": 7.08783231687594
+    },
+    "1D CNN_hour_wf": {},
+    "1D CNN_hour_rows": 5000,
+    "1D CNN_hour_peak": 7489.0,
+    "1D CNN_hour_alerts": 0,
+    "1D CNN_day": {
+      "MAE": 386.4948998773231,
+      "RMSE": 489.94393859178,
+      "MAPE": 6.992971418700941,
+      "sMAPE": 6.893431664207392
+    },
+    "1D CNN_day_wf": {},
+    "1D CNN_day_rows": 5969,
+    "1D CNN_day_peak": 6905.249999999999,
+    "1D CNN_day_alerts": 0,
+    "1D CNN_week": {
+      "MAE": 425.73275148613493,
+      "RMSE": 521.5114773269431,
+      "MAPE": 7.866644366107215,
+      "sMAPE": 7.633974674312512
+    },
+    "1D CNN_week_wf": {},
+    "1D CNN_week_rows": 853,
+    "1D CNN_week_peak": 6706.483105218135,
+    "1D CNN_week_alerts": 0
+  },
+  "Transformer": {
+    "Transformer_hour": {
+      "MAE": 924.2995640851449,
+      "RMSE": 1101.2554670060906,
+      "MAPE": 15.596204068861324,
+      "sMAPE": 15.684999269265479
+    },
+    "Transformer_hour_wf": {},
+    "Transformer_hour_rows": 5000,
+    "Transformer_hour_peak": 7489.0,
+    "Transformer_hour_alerts": 0,
+    "Transformer_day": {
+      "MAE": 596.1921255135546,
+      "RMSE": 739.6942093065115,
+      "MAPE": 10.813116242934125,
+      "sMAPE": 10.651231419467845
+    },
+    "Transformer_day_wf": {},
+    "Transformer_day_rows": 5969,
+    "Transformer_day_peak": 6905.249999999999,
+    "Transformer_day_alerts": 0,
+    "Transformer_week": {
+      "MAE": 498.09281328131544,
+      "RMSE": 610.7858758220899,
+      "MAPE": 9.03804494841936,
+      "sMAPE": 8.920268043376428
+    },
+    "Transformer_week_wf": {},
+    "Transformer_week_rows": 853,
+    "Transformer_week_peak": 6706.483105218135,
+    "Transformer_week_alerts": 0
+  }
+}

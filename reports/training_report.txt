@@ -1,0 +1,303 @@
+================================================================================
+PJMW_hourly.csv - Training Report
+Generated: 2026-06-08 10:39:21
+================================================================================
+
+Dataset: PJMW_hourly.csv
+Load column: PJMW_MW
+Rows: 143,206 hourly observations (2002-2018)
+Targets: Next hour, Next day, Next week
+Models trained: Gradient Boosting, Random Forest, Ridge Regression, LSTM, GRU, 1D CNN, Transformer
+
+========================================
+TABULAR MODELS
+========================================
+------------------------------------------------------------
+Model: Gradient Boosting
+------------------------------------------------------------
+
+  Target: Next hour (hour)
+  Rows used: 143232
+  Holdout metrics:
+    MAE: 49.60
+    RMSE: 64.16
+    MAPE: 0.90%
+    sMAPE: 0.90%
+  Walk-forward metrics:
+    MAE: 49.85
+    RMSE: 66.12
+    MAPE: 0.90%
+    sMAPE: 0.90%
+  Peak threshold: 7,330 MW
+  Peak alerts: 0
+
+  Target: Next day (day)
+  Rows used: 5969
+  Holdout metrics:
+    MAE: 227
+    RMSE: 305
+    MAPE: 4.01%
+    sMAPE: 3.98%
+  Walk-forward metrics:
+    MAE: 236
+    RMSE: 315
+    MAPE: 4.11%
+    sMAPE: 4.12%
+  Peak threshold: 6,905 MW
+  Peak alerts: 0
+
+  Target: Next week (week)
+  Rows used: 853
+  Holdout metrics:
+    MAE: 325
+    RMSE: 420
+    MAPE: 5.75%
+    sMAPE: 5.69%
+  Walk-forward metrics:
+    MAE: 331
+    RMSE: 418
+    MAPE: 5.79%
+    sMAPE: 5.82%
+  Peak threshold: 6,706 MW
+  Peak alerts: 0
+
+------------------------------------------------------------
+Model: Random Forest
+------------------------------------------------------------
+
+  Target: Next hour (hour)
+  Rows used: 143232
+  Holdout metrics:
+    MAE: 52.27
+    RMSE: 68.81
+    MAPE: 0.95%
+    sMAPE: 0.95%
+  Walk-forward metrics:
+    MAE: 52.98
+    RMSE: 71.35
+    MAPE: 0.96%
+    sMAPE: 0.95%
+  Peak threshold: 7,330 MW
+  Peak alerts: 0
+
+  Target: Next day (day)
+  Rows used: 5969
+  Holdout metrics:
+    MAE: 227
+    RMSE: 304
+    MAPE: 4.02%
+    sMAPE: 4.01%
+  Walk-forward metrics:
+    MAE: 233
+    RMSE: 312
+    MAPE: 4.07%
+    sMAPE: 4.07%
+  Peak threshold: 6,905 MW
+  Peak alerts: 0
+
+  Target: Next week (week)
+  Rows used: 853
+  Holdout metrics:
+    MAE: 307
+    RMSE: 393
+    MAPE: 5.42%
+    sMAPE: 5.37%
+  Walk-forward metrics:
+    MAE: 301
+    RMSE: 386
+    MAPE: 5.25%
+    sMAPE: 5.26%
+  Peak threshold: 6,706 MW
+  Peak alerts: 0
+
+------------------------------------------------------------
+Model: Ridge Regression
+------------------------------------------------------------
+
+  Target: Next hour (hour)
+  Rows used: 143232
+  Holdout metrics:
+    MAE: 75.77
+    RMSE: 98.54
+    MAPE: 1.38%
+    sMAPE: 1.38%
+  Walk-forward metrics:
+    MAE: 78.72
+    RMSE: 104
+    MAPE: 1.43%
+    sMAPE: 1.43%
+  Peak threshold: 7,330 MW
+  Peak alerts: 0
+
+  Target: Next day (day)
+  Rows used: 5969
+  Holdout metrics:
+    MAE: 232
+    RMSE: 307
+    MAPE: 4.10%
+    sMAPE: 4.10%
+  Walk-forward metrics:
+    MAE: 236
+    RMSE: 312
+    MAPE: 4.13%
+    sMAPE: 4.14%
+  Peak threshold: 6,905 MW
+  Peak alerts: 0
+
+  Target: Next week (week)
+  Rows used: 853
+  Holdout metrics:
+    MAE: 294
+    RMSE: 380
+    MAPE: 5.17%
+    sMAPE: 5.15%
+  Walk-forward metrics:
+    MAE: 288
+    RMSE: 375
+    MAPE: 5.03%
+    sMAPE: 5.04%
+  Peak threshold: 6,706 MW
+  Peak alerts: 0
+
+========================================
+DEEP LEARNING MODELS
+========================================
+------------------------------------------------------------
+Model: LSTM
+------------------------------------------------------------
+
+  Target: Next hour (hour)
+  Rows used: 5000
+  Holdout metrics:
+    MAE: 257
+    RMSE: 307
+    MAPE: 4.20%
+    sMAPE: 4.30%
+  Peak threshold: 7,489 MW
+  Peak alerts: 0
+
+  Target: Next day (day)
+  Rows used: 5969
+  Holdout metrics:
+    MAE: 289
+    RMSE: 375
+    MAPE: 5.18%
+    sMAPE: 5.12%
+  Peak threshold: 6,905 MW
+  Peak alerts: 0
+
+  Target: Next week (week)
+  Rows used: 853
+  Holdout metrics:
+    MAE: 325
+    RMSE: 414
+    MAPE: 5.81%
+    sMAPE: 5.72%
+  Peak threshold: 6,706 MW
+  Peak alerts: 0
+
+------------------------------------------------------------
+Model: GRU
+------------------------------------------------------------
+
+  Target: Next hour (hour)
+  Rows used: 5000
+  Holdout metrics:
+    MAE: 276
+    RMSE: 332
+    MAPE: 4.62%
+    sMAPE: 4.76%
+  Peak threshold: 7,489 MW
+  Peak alerts: 3
+
+  Target: Next day (day)
+  Rows used: 5969
+  Holdout metrics:
+    MAE: 299
+    RMSE: 388
+    MAPE: 5.40%
+    sMAPE: 5.29%
+  Peak threshold: 6,905 MW
+  Peak alerts: 0
+
+  Target: Next week (week)
+  Rows used: 853
+  Holdout metrics:
+    MAE: 323
+    RMSE: 410
+    MAPE: 5.78%
+    sMAPE: 5.71%
+  Peak threshold: 6,706 MW
+  Peak alerts: 0
+
+------------------------------------------------------------
+Model: 1D CNN
+------------------------------------------------------------
+
+  Target: Next hour (hour)
+  Rows used: 5000
+  Holdout metrics:
+    MAE: 413
+    RMSE: 505
+    MAPE: 7.01%
+    sMAPE: 7.09%
+  Peak threshold: 7,489 MW
+  Peak alerts: 0
+
+  Target: Next day (day)
+  Rows used: 5969
+  Holdout metrics:
+    MAE: 386
+    RMSE: 490
+    MAPE: 6.99%
+    sMAPE: 6.89%
+  Peak threshold: 6,905 MW
+  Peak alerts: 0
+
+  Target: Next week (week)
+  Rows used: 853
+  Holdout metrics:
+    MAE: 426
+    RMSE: 522
+    MAPE: 7.87%
+    sMAPE: 7.63%
+  Peak threshold: 6,706 MW
+  Peak alerts: 0
+
+------------------------------------------------------------
+Model: Transformer
+------------------------------------------------------------
+
+  Target: Next hour (hour)
+  Rows used: 5000
+  Holdout metrics:
+    MAE: 924
+    RMSE: 1,101
+    MAPE: 15.60%
+    sMAPE: 15.68%
+  Peak threshold: 7,489 MW
+  Peak alerts: 0
+
+  Target: Next day (day)
+  Rows used: 5969
+  Holdout metrics:
+    MAE: 596
+    RMSE: 740
+    MAPE: 10.81%
+    sMAPE: 10.65%
+  Peak threshold: 6,905 MW
+  Peak alerts: 0
+
+  Target: Next week (week)
+  Rows used: 853
+  Holdout metrics:
+    MAE: 498
+    RMSE: 611
+    MAPE: 9.04%
+    sMAPE: 8.92%
+  Peak threshold: 6,706 MW
+  Peak alerts: 0
+
+================================================================================
+END OF REPORT
+================================================================================
